@@ -14,6 +14,8 @@ Hub tập hợp tài liệu của **uitplans**, Mini Project đã triển khai t
 
 ## TravelGo
 
+**[Bản xem giao diện TravelGo](https://trytravelgo.vercel.app/)**
+
 - [Thiết kế trên Figma](https://www.figma.com/design/QYzdMjHKiquZjUAvHUdXhq/TravelGo-%E2%80%94-Web-App-UI-Kit---Screens?node-id=7-2&t=aq05BP4RJJEq6tEV-1)
 - [Thư mục video demo trên Google Drive](https://drive.google.com/drive/folders/1j3SIp4OSf510i6EiG4wnR5bkar8lqT67)
 
