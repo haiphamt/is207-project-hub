@@ -114,6 +114,20 @@ TravelGo giúp người dùng khám phá địa điểm tại **TP.HCM**, thốn
 
 Ứng dụng chạy cục bộ với **Angular/TypeScript, Laravel REST API và MySQL**. Đăng nhập dùng phiên web Laravel, có thể cấu hình Google OAuth. Bản đồ hiển thị qua Leaflet. [Mã nguồn và hướng dẫn chạy](https://github.com/haiphamt/TravelGo#readme)
 
+### Điều lệ và tiến độ TravelGo
+
+Nhóm 5 thực hiện TravelGo trong học phần IS207.R11 dưới sự hướng dẫn của ThS. Tạ Việt Phương. Phạm Tuấn Hải điều phối nhóm. Phạm vi bàn giao gồm khám phá địa điểm tại TP.HCM, bình chọn theo nhóm, lập lịch trình cá nhân và xét duyệt đóng góp địa điểm. Tiêu chí bàn giao gồm chạy được với dữ liệu mẫu, kiểm tra được luồng ba vai trò và lưu được lịch trình từ kết quả phòng.
+
+| Sprint | Công việc và kết quả chính |
+| --- | --- |
+| 1 | Xác định bài toán, chốt phạm vi và ba vai trò. |
+| 2 | Hoàn thành đặc tả, sơ đồ nghiệp vụ, kiến trúc, ERD và thiết kế giao diện. |
+| 3 | Tích hợp nền tảng Laravel/MySQL, danh mục, yêu thích, đánh giá và các nhánh lịch trình, xét duyệt. |
+| 4 | Hoàn thiện đăng nhập, điều hướng mobile, phòng cùng đi và lưu lịch trình cá nhân. |
+| 5 | Kiểm tra chức năng chính, hồi quy và chuẩn bị gói cài đặt cục bộ. |
+
+Bản điều lệ, danh sách công việc theo người phụ trách và minh chứng từng mốc nằm ở mục 5.1–5.2 của báo cáo. Đánh giá và tỷ lệ đóng góp của sáu thành viên nằm ở mục 6.2.
+
 ### Phân công đồ án
 
 | Thành viên | Phần phụ trách |
@@ -129,7 +143,7 @@ TravelGo giúp người dùng khám phá địa điểm tại **TP.HCM**, thốn
 
 | Phạm vi | Kết quả | Minh chứng và cách kiểm tra |
 | --- | --- | --- |
-| Frontend | 85/85 ca đạt khi chạy `npm test` trên commit `609aab9`. | [Bộ test frontend](https://github.com/haiphamt/TravelGo/tree/609aab988bd73c1429121c180f79ebf6a8bb2af5/frontend/tests) |
+| Frontend | 85/85 ca đạt trên commit `609aab9`. | [Log chạy lại ngày 18/12/2026](minh-chung/travelgo/frontend-609aab9.txt) · [Bộ test frontend](https://github.com/haiphamt/TravelGo/tree/609aab988bd73c1429121c180f79ebf6a8bb2af5/frontend/tests) |
 | Backend xét duyệt | 25/25 ca PHPUnit đạt trong đợt kiểm tra nhánh xét duyệt. | [Báo cáo kiểm thử](https://github.com/haiphamt/TravelGo/blob/main/backend/docs/OWNER_MODERATION_VALIDATION.md) · [Log PHPUnit](https://github.com/haiphamt/TravelGo/blob/main/backend/docs/evidence/phpunit.txt) |
 | Lịch trình và sao chép từ phòng | 8/8 ca Playwright đạt trong đợt kiểm thử lịch trình trên desktop và mobile. | [Kết quả và ảnh Playwright](https://github.com/haiphamt/TravelGo/tree/main/docs/evidence/room-itinerary-copy) |
 | Phòng cùng đi | Kiểm tra tạo phòng, tham gia bằng mã, bình chọn và chốt kết quả qua hai phiên tài khoản. | [Kết quả và ảnh desktop/mobile](https://github.com/haiphamt/TravelGo/tree/main/docs/evidence/trip-rooms) |
@@ -140,12 +154,13 @@ Ca kiểm tra hồi quy khi mất phản hồi sau thao tác lưu xác nhận l�
 
 | Tài liệu | Nội dung |
 | --- | --- |
-| Báo cáo đồ án | Bản Word rà soát để nộp. Mục 3.3.2 ghi nhật ký sử dụng AI, mục 4.3 tổng hợp kiểm thử và mục 6.2 ghi đóng góp của thành viên. |
+| Báo cáo đồ án | `IS207.R11.docx`. Mục 3.3.2 ghi nhật ký sử dụng AI, mục 4.3 tổng hợp kiểm thử, mục 5.1–5.2 ghi điều lệ và tiến độ, mục 6.2 ghi đánh giá thành viên. |
 | Slide bảo vệ | Bản PDF 24 trang, gồm bài toán, yêu cầu, thiết kế, kiểm thử, demo và hướng phát triển. |
-| Video demo dự phòng | Ghi lại thao tác trên ứng dụng web. |
+| ZIP mã nguồn bàn giao | `TravelGo_IS207_Nhom5_Ma_Nguon.zip`. Có README chạy từ bản giải nén, migration MySQL, seeder và minh chứng kiểm thử. |
+| Demo | Chạy cục bộ theo README trong ZIP. |
 | Mã nguồn và thiết kế | [Repo TravelGo](https://github.com/haiphamt/TravelGo) · [Figma](https://www.figma.com/design/QYzdMjHKiquZjUAvHUdXhq/TravelGo?node-id=43-2) |
 
-Báo cáo, slide và video là các tệp của bộ hồ sơ nộp môn học.
+Báo cáo, slide và ZIP mã nguồn thuộc bộ hồ sơ nộp môn học trên Courses.
 
 ## Quy trình phối hợp
 
