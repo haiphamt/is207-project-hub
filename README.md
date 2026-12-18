@@ -8,7 +8,7 @@
 
 Repository này lưu tài liệu và minh chứng của **Nhóm 5**, môn **Phát triển ứng dụng Web — IS207.R11**, Trường Đại học Công nghệ Thông tin, ĐHQG-HCM. Đường dẫn đã nộp vẫn được giữ để truy cập các tài liệu bên dưới.
 
-Hub kết nối hai dự án của nhóm: **uitplans** là Mini Project đã có sản phẩm chạy online; **TravelGo** là đồ án chính đang phát triển. Mã nguồn, tài liệu sản phẩm và minh chứng được dẫn đến đúng nơi lưu trữ để giảng viên và các thành viên tiện theo dõi.
+Hub tập hợp tài liệu của **uitplans**, Mini Project đã triển khai trực tuyến, và **TravelGo**, đồ án chính có bản tích hợp chạy cục bộ để demo và kiểm thử.
 
 **Giảng viên hướng dẫn:** ThS. Tạ Việt Phương.
 
@@ -24,6 +24,7 @@ Hub kết nối hai dự án của nhóm: **uitplans** là Mini Project đã có
 | Video kiểm soát AI và so sánh công cụ AI | [Thư mục Google Drive](https://drive.google.com/drive/folders/1nuZU3G-NEcOPM4UF4fP5bB-GgAus5R40?usp=drive_link) |
 | Mã nguồn đồ án chính | [haiphamt/TravelGo](https://github.com/haiphamt/TravelGo) |
 | Thiết kế TravelGo | [Figma TravelGo](https://www.figma.com/design/QYzdMjHKiquZjUAvHUdXhq/TravelGo?node-id=43-2) |
+| Hồ sơ và kiểm thử TravelGo | [Đồ án chính TravelGo](#đồ-án-chính--travelgo) |
 
 Bộ nộp Mini Project gồm [slides](minh-chung/uitplans/Slides_Mini_Project.pptx), [báo cáo kiểm thử](minh-chung/uitplans/Kiem_thu_Cong_Dinh.docx) và [các địa chỉ truy cập](minh-chung/uitplans/CAC_DIA_CHI_NOP_BAI_UITPLANS.txt). Nhóm đã demo trực tiếp cho giảng viên. Hai video kiểm soát AI và so sánh công cụ sẽ được bổ sung vào thư mục Drive đã liên kết.
 
@@ -98,23 +99,53 @@ Video kiểm soát AI và video so sánh hai công cụ được tập hợp tro
 
 **Tên đề tài:** TravelGo — Nền tảng khám phá địa điểm và lập lịch trình du lịch thông minh.
 
-TravelGo hỗ trợ tìm địa điểm và lập lịch trình theo thời gian, ngân sách, sở thích. Phạm vi dữ liệu ban đầu là **TP.HCM và Đà Lạt**; **Góc Địa Phương** triển khai trước tại TP.HCM. Dữ liệu địa điểm sử dụng OpenStreetMap và đóng góp có kiểm duyệt; Google Maps được mở bằng liên kết để dẫn đường.
+TravelGo giúp người dùng khám phá địa điểm tại **TP.HCM**, thống nhất điểm ghé với bạn bè và lưu lịch trình cá nhân. **Góc Địa Phương** giới thiệu những điểm bán nhỏ và hàng rong theo món, vị trí và khung giờ đã ghi nhận. Dữ liệu bản đồ dùng OpenStreetMap và người dùng có thể mở Google Maps để xem chỉ đường.
 
 <img src="assets/travelgo-design.png" alt="Bản thiết kế TravelGo — Góc Địa Phương" width="100%">
 
-*Bản thiết kế giao diện, dữ liệu minh họa; không phải minh chứng toàn bộ chức năng đã triển khai.*
+*Thiết kế giao diện Góc Địa Phương trên Figma.*
 
-### Phạm vi dự kiến
+### Kết quả và môi trường demo
 
-- Tìm kiếm, lọc và xem chi tiết địa điểm; lưu yêu thích.
-- Đánh giá 1–5 sao, nhận xét và ảnh; đề xuất thay đổi thông tin có kiểm duyệt.
-- Lập lịch trình thủ công hoặc nhận gợi ý AI từ địa điểm có trong TravelGo.
-- Cùng bạn bè bình chọn địa điểm và thống nhất lịch trình.
-- Chủ cơ sở/người bán đề nghị quyền quản lý địa điểm; quản trị viên quản lý tài khoản và nội dung.
+- Tìm, lọc, xem địa điểm trên bản đồ, lưu yêu thích và đánh giá.
+- Tạo phòng, mời bạn qua mã, bình chọn, chốt điểm ghé và lưu kết quả thành lịch trình cá nhân.
+- Chỉnh thứ tự và thời gian ghé trong lịch trình. Bản demo dùng bộ mô phỏng để xem trước gợi ý lịch trình.
+- Gửi đề xuất địa điểm hoặc đề nghị quyền quản lý để quản trị viên xét duyệt.
 
-**Công nghệ đã chốt:** Angular/TypeScript, PHP/Laravel REST API, MySQL, Eloquent/migrations, Laravel Sanctum và Leaflet/OpenStreetMap.
+Ứng dụng chạy cục bộ với **Angular/TypeScript, Laravel REST API và MySQL**. Đăng nhập dùng phiên web Laravel, có thể cấu hình Google OAuth. Bản đồ hiển thị qua Leaflet. [Mã nguồn và hướng dẫn chạy](https://github.com/haiphamt/TravelGo#readme)
 
-Theo README hiện có, bản frontend khởi tạo ngày 18/10/2026 dùng dữ liệu minh họa và lưu thao tác trên trình duyệt; chưa kết nối Laravel/MySQL, xác thực, AI hoặc phòng cùng đi. Tiến độ mới hơn được cập nhật tại [repository TravelGo](https://github.com/haiphamt/TravelGo). Hub không xem phạm vi dự kiến là chức năng đã hoàn thành.
+### Phân công đồ án
+
+| Thành viên | Phần phụ trách |
+| --- | --- |
+| Phạm Tuấn Hải | Giao diện Angular, tìm kiếm và lọc, xác thực, phân quyền, điều hướng mobile, tối ưu tải Trang chủ và tổng hợp hồ sơ bàn giao. |
+| Nguyễn Thị Quỳnh Hân | Lưu lịch trình cá nhân và sao chép lịch trình từ phòng. |
+| Phạm Công Định | Phòng cùng đi, mã mời, bình chọn và chốt kết quả. |
+| Chung Minh Hiếu | Khởi tạo Laravel và kiểm tra cấu hình MySQL. |
+| Lê Nguyễn Hữu Hiếu | Lược đồ địa điểm, API yêu thích và đánh giá. |
+| Triệu Quang Huy | Đóng góp địa điểm, xét duyệt và cấp quyền Chủ cơ sở. |
+
+### Minh chứng kiểm thử TravelGo
+
+| Phạm vi | Kết quả | Minh chứng và cách kiểm tra |
+| --- | --- | --- |
+| Frontend | 85/85 ca đạt khi chạy `npm test` trên commit `609aab9`. | [Bộ test frontend](https://github.com/haiphamt/TravelGo/tree/609aab988bd73c1429121c180f79ebf6a8bb2af5/frontend/tests) |
+| Backend xét duyệt | 25/25 ca PHPUnit đạt trong đợt kiểm tra nhánh xét duyệt. | [Báo cáo kiểm thử](https://github.com/haiphamt/TravelGo/blob/main/backend/docs/OWNER_MODERATION_VALIDATION.md) · [Log PHPUnit](https://github.com/haiphamt/TravelGo/blob/main/backend/docs/evidence/phpunit.txt) |
+| Lịch trình và sao chép từ phòng | 8/8 ca Playwright đạt trong đợt kiểm thử lịch trình trên desktop và mobile. | [Kết quả và ảnh Playwright](https://github.com/haiphamt/TravelGo/tree/main/docs/evidence/room-itinerary-copy) |
+| Phòng cùng đi | Kiểm tra tạo phòng, tham gia bằng mã, bình chọn và chốt kết quả qua hai phiên tài khoản. | [Kết quả và ảnh desktop/mobile](https://github.com/haiphamt/TravelGo/tree/main/docs/evidence/trip-rooms) |
+
+Ca kiểm tra hồi quy khi mất phản hồi sau thao tác lưu xác nhận lần gửi lại mở đúng bản lịch trình cá nhân đã tạo. [Chi tiết và ảnh đối chiếu](https://github.com/haiphamt/TravelGo/tree/main/docs/evidence/room-itinerary-copy)
+
+### Hồ sơ bàn giao TravelGo
+
+| Tài liệu | Nội dung |
+| --- | --- |
+| Báo cáo đồ án | Bản Word rà soát để nộp. Mục 3.3.2 ghi nhật ký sử dụng AI, mục 4.3 tổng hợp kiểm thử và mục 6.2 ghi đóng góp của thành viên. |
+| Slide bảo vệ | Bản PDF 24 trang, gồm bài toán, yêu cầu, thiết kế, kiểm thử, demo và hướng phát triển. |
+| Video demo dự phòng | Ghi lại thao tác trên ứng dụng web. |
+| Mã nguồn và thiết kế | [Repo TravelGo](https://github.com/haiphamt/TravelGo) · [Figma](https://www.figma.com/design/QYzdMjHKiquZjUAvHUdXhq/TravelGo?node-id=43-2) |
+
+Báo cáo, slide và video là các tệp của bộ hồ sơ nộp môn học.
 
 ## Quy trình phối hợp
 
@@ -161,7 +192,4 @@ Sau build, kiểm tra các luồng chính trên desktop/mobile và bản online.
 | Product Brief, user stories, kiến trúc, UI/UX, AI Log và test case của Mini Project | [Notion uitplans](https://app.notion.com/p/3ee533490aed81f7ab5eee549942f2c3) |
 | Mã nguồn, README và tài liệu kỹ thuật uitplans | [Repository uitplans](https://github.com/haiphamt/uitplans) |
 | Video kiểm soát AI và so sánh công cụ | [Drive video AI](https://drive.google.com/drive/folders/1nuZU3G-NEcOPM4UF4fP5bB-GgAus5R40?usp=drive_link) |
-| Mã nguồn và phạm vi TravelGo | [Repository TravelGo](https://github.com/haiphamt/TravelGo) |
-| Thiết kế TravelGo | [Figma](https://www.figma.com/design/QYzdMjHKiquZjUAvHUdXhq/TravelGo?node-id=43-2) |
-
-Cập nhật nội dung Hub ngày **28/10/2026**. Các minh chứng kiểm thử giữ ngày thực hiện riêng; liên kết và trạng thái video được rà lại trước khi chốt hồ sơ.
+| Hồ sơ TravelGo | [Kết quả, phân công và minh chứng kiểm thử](#đồ-án-chính--travelgo) |
