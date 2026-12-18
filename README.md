@@ -12,6 +12,11 @@ Hub tập hợp tài liệu của **uitplans**, Mini Project đã triển khai t
 
 **Giảng viên hướng dẫn:** ThS. Tạ Việt Phương.
 
+## TravelGo
+
+- [Thiết kế trên Figma](https://www.figma.com/design/QYzdMjHKiquZjUAvHUdXhq/TravelGo-%E2%80%94-Web-App-UI-Kit---Screens?node-id=7-2&t=aq05BP4RJJEq6tEV-1)
+- [Thư mục video demo trên Google Drive](https://drive.google.com/drive/folders/1j3SIp4OSf510i6EiG4wnR5bkar8lqT67)
+
 ## Truy cập nhanh
 
 | Nội dung | Liên kết |
@@ -23,7 +28,7 @@ Hub tập hợp tài liệu của **uitplans**, Mini Project đã triển khai t
 | Danh mục nội dung học | [Learning catalogue](https://uitplans.netlify.app/catalog.html) |
 | Video kiểm soát AI và so sánh công cụ AI | [Thư mục Google Drive](https://drive.google.com/drive/folders/1nuZU3G-NEcOPM4UF4fP5bB-GgAus5R40?usp=drive_link) |
 | Mã nguồn đồ án chính | [haiphamt/TravelGo](https://github.com/haiphamt/TravelGo) |
-| Thiết kế TravelGo | [Figma TravelGo](https://www.figma.com/design/QYzdMjHKiquZjUAvHUdXhq/TravelGo?node-id=43-2) |
+| Thiết kế TravelGo | [Figma TravelGo](https://www.figma.com/design/QYzdMjHKiquZjUAvHUdXhq/TravelGo-%E2%80%94-Web-App-UI-Kit---Screens?node-id=7-2&t=aq05BP4RJJEq6tEV-1) |
 | Hồ sơ và kiểm thử TravelGo | [Đồ án chính TravelGo](#đồ-án-chính--travelgo) |
 
 Bộ nộp Mini Project gồm [slides](minh-chung/uitplans/Slides_Mini_Project.pptx), [báo cáo kiểm thử](minh-chung/uitplans/Kiem_thu_Cong_Dinh.docx) và [các địa chỉ truy cập](minh-chung/uitplans/CAC_DIA_CHI_NOP_BAI_UITPLANS.txt). Nhóm đã demo trực tiếp cho giảng viên. Hai video kiểm soát AI và so sánh công cụ sẽ được bổ sung vào thư mục Drive đã liên kết.
@@ -157,8 +162,8 @@ Ca kiểm tra hồi quy khi mất phản hồi sau thao tác lưu xác nhận l�
 | Báo cáo đồ án | `IS207.R11.docx`. Mục 3.3.2 ghi nhật ký sử dụng AI, mục 4.3 tổng hợp kiểm thử, mục 5.1–5.2 ghi điều lệ và tiến độ, mục 6.2 ghi đánh giá thành viên. |
 | Slide bảo vệ | Bản PDF 24 trang, gồm bài toán, yêu cầu, thiết kế, kiểm thử, demo và hướng phát triển. |
 | ZIP mã nguồn bàn giao | `TravelGo_IS207_Nhom5_Ma_Nguon.zip`. Có README chạy từ bản giải nén, migration MySQL, seeder và minh chứng kiểm thử. |
-| Demo | Chạy cục bộ theo README trong ZIP. |
-| Mã nguồn và thiết kế | [Repo TravelGo](https://github.com/haiphamt/TravelGo) · [Figma](https://www.figma.com/design/QYzdMjHKiquZjUAvHUdXhq/TravelGo?node-id=43-2) |
+| Demo | Chạy cục bộ theo README trong ZIP. [Thư mục video demo trên Google Drive](https://drive.google.com/drive/folders/1j3SIp4OSf510i6EiG4wnR5bkar8lqT67) |
+| Mã nguồn và thiết kế | [Repo TravelGo](https://github.com/haiphamt/TravelGo) · [Figma](https://www.figma.com/design/QYzdMjHKiquZjUAvHUdXhq/TravelGo-%E2%80%94-Web-App-UI-Kit---Screens?node-id=7-2&t=aq05BP4RJJEq6tEV-1) |
 
 Báo cáo, slide và ZIP mã nguồn thuộc bộ hồ sơ nộp môn học trên Courses.
 
